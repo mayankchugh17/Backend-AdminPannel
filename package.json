@@ -1,6 +1,6 @@
 {
   "scripts": {
-    "start": "nodemon app.js"
+    "start": "node app.js"
   },
   "engines": {
   "node": "22.12.0"
